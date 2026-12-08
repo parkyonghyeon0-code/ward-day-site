@@ -1,10 +1,10 @@
 {
-  "approvedBy": "ready",
-  "approvedAt": "2026-12-07T15:21:40.841Z",
-  "reason": "모든 자료 정상 관측",
+  "approvedBy": "rdady",
+  "approvedAt": "2026-12-08T12:38:07.770Z",
+  "reason": "여행 경보",
   "basedOn": {
-    "statusUpdatedAt": "2026-12-07T14:04:16.304Z",
-    "indexUpdatedAt": "2026-12-07T14:04:16.344Z",
+    "statusUpdatedAt": "2026-12-08T06:55:35.739Z",
+    "indexUpdatedAt": "2026-12-08T06:55:35.777Z",
     "baselineApprovedAt": "2026-12-06"
   },
   "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 숫자는 전쟁 발생 확률이 아닙니다.",
@@ -22,7 +22,7 @@
       "observed": 7,
       "total": 7,
       "notConnected": [
-        "항공 운항(인천공항)"
+        "항공 운항(인천공항, 평소 수준을 기록하는 중)"
       ],
       "note": "관측되지 않은 자료는 점수에 0으로 들어갑니다. 커버리지가 낮으면 실제보다 낮게 나올 수 있습니다."
     },
@@ -41,7 +41,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-07T14:03:42.149Z",
+      "lastOkAt": "2026-12-08T06:54:22.745Z",
       "pageUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
       "url": "https://cadataapi.state.gov/api/XMLTravelAdvisories",
       "attribution": "U.S. Department of State, Travel Advisories"
@@ -59,7 +59,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-07T14:03:43.008Z",
+      "lastOkAt": "2026-12-08T06:54:24.486Z",
       "pageUrl": "https://www.gov.uk/foreign-travel-advice/south-korea",
       "url": "https://www.gov.uk/api/content/foreign-travel-advice/south-korea",
       "attribution": "UK Foreign, Commonwealth & Development Office (Open Government Licence v3.0)"
@@ -76,7 +76,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-07T14:03:43.751Z",
+      "lastOkAt": "2026-12-08T06:54:25.533Z",
       "pageUrl": "https://travel.gc.ca/destinations/south-korea",
       "url": "https://data.international.gc.ca/travel-voyage/index-updated.json",
       "attribution": "Contains information licensed under the Open Government Licence – Canada (Global Affairs Canada, Travel Advice and Advisories)"
@@ -92,7 +92,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-07T14:03:45.777Z",
+      "lastOkAt": "2026-12-08T06:54:26.490Z",
       "pageUrl": "https://www.anzen.mofa.go.jp/",
       "url": "https://www.ezairyu.mofa.go.jp/opendata/country/0082L.xml",
       "attribution": "出典：外務省 海外安全情報オープンデータ（WAR WATCH가 위험 단계 항목만 추출·가공）"
@@ -109,7 +109,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-07T14:03:46.944Z",
+      "lastOkAt": "2026-12-08T06:54:26.798Z",
       "pageUrl": "https://cs.mfa.gov.cn/aqtx/",
       "url": "https://cs.mfa.gov.cn/aqtx/",
       "attribution": "中华人民共和国外交部 中国领事服务网 安全提醒 (제목·링크·날짜만 인용)"
@@ -126,7 +126,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-07T14:03:47.951Z",
+      "lastOkAt": "2026-12-08T06:54:27.405Z",
       "pageUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "attribution": "Source: European Union Aviation Safety Agency (EASA), Conflict Zone Information Bulletins"
@@ -148,7 +148,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-07T14:03:48.315Z",
+      "lastOkAt": "2026-12-08T06:54:27.546Z",
       "pageUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "url": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "attribution": "Source: U.S. Federal Aviation Administration, Prohibitions, Restrictions and Notices"
