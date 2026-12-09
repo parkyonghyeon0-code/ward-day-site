@@ -1,6 +1,6 @@
 {
   "approvedBy": "자동 갱신",
-  "approvedAt": "2026-12-09T07:26:03.366Z",
+  "approvedAt": "2026-12-09T13:12:44.986Z",
   "reason": "조건부 자동 갱신: 모든 자료 정상 관측, 이전 승인과 같은 내용 (2027-01-04T00:00:00+09:00까지 운영)",
   "autoApproved": true,
   "humanApproval": {
@@ -8,8 +8,8 @@
     "approvedAt": "2026-12-08T12:38:07.770Z"
   },
   "basedOn": {
-    "statusUpdatedAt": "2026-12-09T07:26:03.237Z",
-    "indexUpdatedAt": "2026-12-09T07:26:03.277Z",
+    "statusUpdatedAt": "2026-12-09T13:12:44.880Z",
+    "indexUpdatedAt": "2026-12-09T13:12:44.913Z",
     "baselineApprovedAt": "2026-12-06"
   },
   "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 숫자는 전쟁 발생 확률이 아닙니다.",
@@ -46,7 +46,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-09T07:25:23.074Z",
+      "lastOkAt": "2026-12-09T13:11:59.893Z",
       "pageUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
       "url": "https://cadataapi.state.gov/api/XMLTravelAdvisories",
       "attribution": "U.S. Department of State, Travel Advisories"
@@ -59,12 +59,12 @@
       "state": "정상 관측",
       "fact": {
         "text": "경고 표시 없음",
-        "detail": "최근 변경 설명: \"Updated information about submitting e-Arrivals cards when arriving in Korea (‘Entry requirements’ page).\"",
-        "sourceUpdatedAt": "2026-05-14T11:06:39+01:00"
+        "detail": "최근 변경 설명: \"Updated information on K-ETA exemptions (‘Entry requirements’ page).\"",
+        "sourceUpdatedAt": "2026-12-09T10:33:38+00:00"
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-09T07:25:24.507Z",
+      "lastOkAt": "2026-12-09T13:12:01.071Z",
       "pageUrl": "https://www.gov.uk/foreign-travel-advice/south-korea",
       "url": "https://www.gov.uk/api/content/foreign-travel-advice/south-korea",
       "attribution": "UK Foreign, Commonwealth & Development Office (Open Government Licence v3.0)"
@@ -81,7 +81,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-09T07:25:24.655Z",
+      "lastOkAt": "2026-12-09T13:12:01.651Z",
       "pageUrl": "https://travel.gc.ca/destinations/south-korea",
       "url": "https://data.international.gc.ca/travel-voyage/index-updated.json",
       "attribution": "Contains information licensed under the Open Government Licence – Canada (Global Affairs Canada, Travel Advice and Advisories)"
@@ -97,7 +97,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-09T07:25:25.178Z",
+      "lastOkAt": "2026-12-09T13:12:02.893Z",
       "pageUrl": "https://www.anzen.mofa.go.jp/",
       "url": "https://www.ezairyu.mofa.go.jp/opendata/country/0082L.xml",
       "attribution": "出典：外務省 海外安全情報オープンデータ（WAR WATCH가 위험 단계 항목만 추출·가공）"
@@ -114,7 +114,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-09T07:25:26.050Z",
+      "lastOkAt": "2026-12-09T13:12:03.379Z",
       "pageUrl": "https://cs.mfa.gov.cn/aqtx/",
       "url": "https://cs.mfa.gov.cn/aqtx/",
       "attribution": "中华人民共和国外交部 中国领事服务网 安全提醒 (제목·링크·날짜만 인용)"
@@ -131,7 +131,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-09T07:25:26.868Z",
+      "lastOkAt": "2026-12-09T13:12:04.260Z",
       "pageUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "attribution": "Source: European Union Aviation Safety Agency (EASA), Conflict Zone Information Bulletins"
@@ -153,7 +153,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-09T07:25:27.028Z",
+      "lastOkAt": "2026-12-09T13:12:04.835Z",
       "pageUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "url": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "attribution": "Source: U.S. Federal Aviation Administration, Prohibitions, Restrictions and Notices"
